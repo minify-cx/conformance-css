@@ -18375,6 +18375,15 @@
     },
     {
       "detail": "",
+      "id": "27b7bf877b909436",
+      "kind": "style-block",
+      "offset": 538,
+      "source": "css/css-position/position-fixed-scroll-nested-fixed-z-order.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "23b5f52bb5f3b8a6",
       "kind": "style-block",
       "offset": 451,
@@ -19126,6 +19135,15 @@
       "kind": "style-block",
       "offset": 250,
       "source": "css/css-position/backdrop-inherit-rendered.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "614cb08d22df0326",
+      "kind": "style-block",
+      "offset": 586,
+      "source": "css/css-position/position-absolute-root-element-dynamic-height.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -24243,6 +24261,15 @@
     },
     {
       "detail": "",
+      "id": "5a99e5d4a0b39dc6",
+      "kind": "style-block",
+      "offset": 235,
+      "source": "css/selectors/nth-child-of-whole-subtree-invalidation-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "f97f2f6ae6454278",
       "kind": "style-block",
       "offset": 529,
@@ -26043,6 +26070,33 @@
     },
     {
       "detail": "",
+      "id": "33ff01b773739e19",
+      "kind": "style-block",
+      "offset": 391,
+      "source": "css/css-nesting/style-rule-style-after-insert-rule.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e7e38112ef207b08",
+      "kind": "style-block",
+      "offset": 457,
+      "source": "css/css-nesting/style-rule-style-after-insert-rule.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "66c408c174163d3b",
+      "kind": "style-block",
+      "offset": 541,
+      "source": "css/css-nesting/style-rule-style-after-insert-rule.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "2b0d513c1b0db642",
       "kind": "style-block",
       "offset": 534,
@@ -26290,6 +26344,15 @@
       "kind": "style-block",
       "offset": 528,
       "source": "css/css-nesting/host-nesting-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2921aee59c4d5d17",
+      "kind": "style-block",
+      "offset": 643,
+      "source": "css/css-align/baseline-of-scrollable-003.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -33085,6 +33148,15 @@
       "kind": "style-block",
       "offset": 447,
       "source": "css/css-properties-values-api/font-size-animation.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "261fb68c38b1428f",
+      "kind": "style-block",
+      "offset": 297,
+      "source": "css/css-properties-values-api/at-property-shorthand.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -43152,6 +43224,24 @@
     },
     {
       "detail": "",
+      "id": "e54a0f2b60f10d9a",
+      "kind": "style-block",
+      "offset": 412,
+      "source": "css/cssom/delete-namespace-rule-when-layer-statement-exists.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c0ad5c8d06a3259e",
+      "kind": "style-block",
+      "offset": 483,
+      "source": "css/cssom/delete-namespace-rule-when-layer-statement-exists.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "afc5fa1f4aaf0e05",
       "kind": "style-block",
       "offset": 377,
@@ -45528,6 +45618,15 @@
     },
     {
       "detail": "",
+      "id": "19ed25f408952570",
+      "kind": "style-block",
+      "offset": 75,
+      "source": "css/css-pseudo/before-after-marker-sheet-dynamic-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "f0439793f2cce39c",
       "kind": "style-block",
       "offset": 506,
@@ -45568,6 +45667,24 @@
       "kind": "style-block",
       "offset": 486,
       "source": "css/css-pseudo/hover-on-pseudo-elements.tentative.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ecf677671e7702f3",
+      "kind": "style-block",
+      "offset": 569,
+      "source": "css/css-pseudo/marker-not-matched-by-other-pseudo-selectors.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e5cee2329540b6e5",
+      "kind": "style-block",
+      "offset": 1641,
+      "source": "css/css-pseudo/marker-not-matched-by-other-pseudo-selectors.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -47256,6 +47373,15 @@
     },
     {
       "detail": "",
+      "id": "746827827384ed5b",
+      "kind": "style-block",
+      "offset": 466,
+      "source": "css/css-pseudo/before-after-marker-sheet-dynamic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "f1913ea595c7dc18",
       "kind": "style-block",
       "offset": 226,
@@ -48168,6 +48294,15 @@
       "id": "b8c52b8fb3ffc241",
       "kind": "style-block",
       "offset": 1569,
+      "source": "css/css-pseudo/events-on-pseudo-element-shadow-dom.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "99cec2713f93f67d",
+      "kind": "style-block",
+      "offset": 7316,
       "source": "css/css-pseudo/events-on-pseudo-element-shadow-dom.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -59523,6 +59658,15 @@
     },
     {
       "detail": "",
+      "id": "48a772761ff7d3a8",
+      "kind": "style-block",
+      "offset": 267,
+      "source": "css/css-view-transitions/retarget-pseudo-animation-after-skip-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "2adb23730d82e4f0",
       "kind": "style-block",
       "offset": 429,
@@ -62515,6 +62659,15 @@
       "kind": "style-block",
       "offset": 362,
       "source": "css/css-content/quotes-034.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6cafe9e56cebc03b",
+      "kind": "style-block",
+      "offset": 644,
+      "source": "css/css-content/quotes-036.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -69693,6 +69846,15 @@
     },
     {
       "detail": "",
+      "id": "e267ad1cda9be54b",
+      "kind": "style-block",
+      "offset": 508,
+      "source": "css/css-multicol/multicol-inline-block-baseline-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "9c44ef3224b342a3",
       "kind": "style-block",
       "offset": 23,
@@ -70440,6 +70602,15 @@
     },
     {
       "detail": "",
+      "id": "0b86596fab0898f3",
+      "kind": "style-block",
+      "offset": 944,
+      "source": "css/css-shadow/host-functional-subject-invalidation.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "59aeb01a0daeabc6",
       "kind": "style-block",
       "offset": 825,
@@ -71110,6 +71281,24 @@
       "kind": "style-block",
       "offset": 380,
       "source": "css/css-shadow/has-slotted-functional-002.tentative.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "82e6945eb9366aec",
+      "kind": "style-block",
+      "offset": 344,
+      "source": "css/css-shadow/slotted-details-content-before.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "bb949315f123a36b",
+      "kind": "style-block",
+      "offset": 560,
+      "source": "css/css-shadow/slotted-details-content-before.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -72240,6 +72429,15 @@
     },
     {
       "detail": "",
+      "id": "01edc58b0f3c7425",
+      "kind": "style-block",
+      "offset": 482,
+      "source": "css/filter-effects/reference-filter-geometry-008.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "4ed458e3f7e59f1f",
       "kind": "style-block",
       "offset": 294,
@@ -73122,6 +73320,15 @@
     },
     {
       "detail": "",
+      "id": "d8e1a26ded1e1b20",
+      "kind": "style-block",
+      "offset": 506,
+      "source": "css/filter-effects/reference-filter-geometry-004.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "ab39304032c03727",
       "kind": "style-block",
       "offset": 925,
@@ -73500,6 +73707,15 @@
     },
     {
       "detail": "",
+      "id": "37a4a46d541072bf",
+      "kind": "style-block",
+      "offset": 438,
+      "source": "css/filter-effects/reference-filter-geometry-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "ce6c0e9398acc38c",
       "kind": "style-block",
       "offset": 460,
@@ -73513,6 +73729,15 @@
       "kind": "style-block",
       "offset": 135,
       "source": "css/filter-effects/backdrop-filters-saturate-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "57a9e2a2ac1ba31f",
+      "kind": "style-block",
+      "offset": 620,
+      "source": "css/filter-effects/reference-filter-geometry-007.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -74004,6 +74229,15 @@
     },
     {
       "detail": "",
+      "id": "4abddb2b6629cb0d",
+      "kind": "style-block",
+      "offset": 525,
+      "source": "css/filter-effects/reference-filter-geometry-005.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "54445e413175750b",
       "kind": "style-block",
       "offset": 517,
@@ -74382,6 +74616,15 @@
     },
     {
       "detail": "",
+      "id": "7de1c285ae9cf1a1",
+      "kind": "style-block",
+      "offset": 505,
+      "source": "css/filter-effects/reference-filter-geometry-006.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "a7b277beb2ae2f13",
       "kind": "style-block",
       "offset": 365,
@@ -74557,6 +74800,15 @@
       "kind": "style-block",
       "offset": 583,
       "source": "css/filter-effects/dynamic-filter-changes-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a670afe91624f3bb",
+      "kind": "style-block",
+      "offset": 435,
+      "source": "css/filter-effects/reference-filter-geometry-002.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -76281,6 +76533,15 @@
     },
     {
       "detail": "",
+      "id": "7533bbffd5a0aa8a",
+      "kind": "style-block",
+      "offset": 402,
+      "source": "css/css-values/random-item-taint-animation.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "895d513782e61e6a",
       "kind": "style-block",
       "offset": 356,
@@ -76425,7 +76686,7 @@
     },
     {
       "detail": "",
-      "id": "57c16aeae5a0a13f",
+      "id": "e375f2aaf3bddffc",
       "kind": "style-block",
       "offset": 278,
       "source": "css/css-values/attr-security-animation.html",
@@ -77532,7 +77793,7 @@
     },
     {
       "detail": "",
-      "id": "096b10733aa3ddd6",
+      "id": "fa363d4480c94c93",
       "kind": "style-block",
       "offset": 330,
       "source": "css/css-values/attr-security-if.html",
@@ -78801,45 +79062,90 @@
     },
     {
       "detail": "",
-      "id": "fabe59d0fd385de7",
+      "id": "4557ba4ba68eb1d1",
       "kind": "declaration",
-      "offset": 2398,
+      "offset": 2146,
       "source": "css/css-values/random-item-valid.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "6855cc753ee0c68f",
+      "id": "6b5d9ae3debc0d57",
       "kind": "declaration",
-      "offset": 2465,
+      "offset": 2229,
       "source": "css/css-values/random-item-valid.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "1c756cb3409e56e8",
+      "id": "4016dee3bf5186fb",
       "kind": "declaration",
-      "offset": 2537,
+      "offset": 2377,
       "source": "css/css-values/random-item-valid.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "e12b39a25fe328f2",
+      "id": "de4ffa2d8dd8b510",
       "kind": "declaration",
-      "offset": 2616,
+      "offset": 2455,
       "source": "css/css-values/random-item-valid.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "2999e7e93dd8238a",
+      "id": "4e5a536432211a62",
       "kind": "declaration",
-      "offset": 2700,
+      "offset": 2535,
+      "source": "css/css-values/random-item-valid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0bcbbd8aa5c00dbb",
+      "kind": "declaration",
+      "offset": 2943,
+      "source": "css/css-values/random-item-valid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8fef162390bc8919",
+      "kind": "declaration",
+      "offset": 3010,
+      "source": "css/css-values/random-item-valid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "aeb60fbb81653c85",
+      "kind": "declaration",
+      "offset": 3082,
+      "source": "css/css-values/random-item-valid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d682d44123c42ec6",
+      "kind": "declaration",
+      "offset": 3161,
+      "source": "css/css-values/random-item-valid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f2ea4956d0412be9",
+      "kind": "declaration",
+      "offset": 3245,
       "source": "css/css-values/random-item-valid.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -79827,6 +80133,42 @@
     },
     {
       "detail": "",
+      "id": "dce4393c909adb06",
+      "kind": "declaration",
+      "offset": 574,
+      "source": "css/css-values/inherit-function-fallback-braces.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7dc0c473e8916600",
+      "kind": "declaration",
+      "offset": 660,
+      "source": "css/css-values/inherit-function-fallback-braces.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d9fed271a4b9c924",
+      "kind": "declaration",
+      "offset": 748,
+      "source": "css/css-values/inherit-function-fallback-braces.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "938c5a1883e9d838",
+      "kind": "declaration",
+      "offset": 835,
+      "source": "css/css-values/inherit-function-fallback-braces.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "0ad8256f503cd8ab",
       "kind": "style-block",
       "offset": 359,
@@ -80776,6 +81118,15 @@
       "kind": "style-block",
       "offset": 309,
       "source": "css/css-ruby/ruby-overhang-dynamic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "5d58c40321a1c854",
+      "kind": "style-block",
+      "offset": 435,
+      "source": "css/css-ruby/ruby-line-break-suppression-006.tentative.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -82293,6 +82644,15 @@
     },
     {
       "detail": "",
+      "id": "b5d0608e9acf0c17",
+      "kind": "style-block",
+      "offset": 75,
+      "source": "css/css-contain/contain-paint-single-axis-overflow-clip-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "73d90ffd36f1b0b9",
       "kind": "style-block",
       "offset": 518,
@@ -83679,6 +84039,15 @@
     },
     {
       "detail": "",
+      "id": "180a1b58ef88ab31",
+      "kind": "style-block",
+      "offset": 657,
+      "source": "css/css-contain/contain-paint-single-axis-overflow-clip-scrollable-overflow.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "b8fa34f9444702f1",
       "kind": "style-block",
       "offset": 548,
@@ -84250,6 +84619,15 @@
       "kind": "style-block",
       "offset": 409,
       "source": "css/css-contain/contain-layout-size-003.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c16a7196d2f686d1",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-contain/contain-paint-single-axis-overflow-clip.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -85452,6 +85830,15 @@
     },
     {
       "detail": "",
+      "id": "bd7637a35f92abdf",
+      "kind": "style-block",
+      "offset": 454,
+      "source": "css/css-cascade/scope-start-mixed-case-type-selector.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "55f93d8abd2ea5de",
       "kind": "style-block",
       "offset": 241,
@@ -85528,6 +85915,15 @@
       "kind": "style-block",
       "offset": 994,
       "source": "css/css-cascade/scope-pseudo-element-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7b5c15440f34bfcb",
+      "kind": "style-block",
+      "offset": 387,
+      "source": "css/css-cascade/scope-pseudo-element-matching.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -87913,6 +88309,15 @@
       "kind": "style-block",
       "offset": 2292,
       "source": "css/css-cascade/scope-focus.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "89df61678ef58a81",
+      "kind": "style-block",
+      "offset": 224,
+      "source": "css/css-cascade/scope-nested-declarations-invalidation-crash.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -92301,6 +92706,15 @@
     },
     {
       "detail": "",
+      "id": "a6c5720d9cd54b45",
+      "kind": "style-block",
+      "offset": 226,
+      "source": "css/css-anchor-position/position-static-during-interleaved-recalc-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "a0b32f4477aad9f8",
       "kind": "style-block",
       "offset": 336,
@@ -92584,6 +92998,15 @@
       "kind": "style-block",
       "offset": 403,
       "source": "css/css-anchor-position/scroll-to-anchored-fixed-002.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3006509ad12ba63f",
+      "kind": "style-block",
+      "offset": 330,
+      "source": "css/css-anchor-position/scrollable-containing-block-dynamic.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -93705,6 +94128,60 @@
     },
     {
       "detail": "",
+      "id": "22a39e12ba8b720e",
+      "kind": "style-block",
+      "offset": 609,
+      "source": "css/css-anchor-position/anchor-name-shadow-higher-tree-rules.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a7f2a54c438666cb",
+      "kind": "style-block",
+      "offset": 1572,
+      "source": "css/css-anchor-position/anchor-name-shadow-higher-tree-rules.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "390e30b9d3d2c19f",
+      "kind": "style-block",
+      "offset": 2047,
+      "source": "css/css-anchor-position/anchor-name-shadow-higher-tree-rules.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6bc9562f080533e1",
+      "kind": "style-block",
+      "offset": 2534,
+      "source": "css/css-anchor-position/anchor-name-shadow-higher-tree-rules.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "644a8c221490cfa5",
+      "kind": "style-block",
+      "offset": 3046,
+      "source": "css/css-anchor-position/anchor-name-shadow-higher-tree-rules.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "5a0cc6977f6d2284",
+      "kind": "style-block",
+      "offset": 3738,
+      "source": "css/css-anchor-position/anchor-name-shadow-higher-tree-rules.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "39f3f85b3494e87e",
       "kind": "style-block",
       "offset": 46,
@@ -94627,6 +95104,15 @@
       "kind": "style-block",
       "offset": 93,
       "source": "css/css-anchor-position/remove-anchor-dirty-layout.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "36fa60430f16c154",
+      "kind": "style-block",
+      "offset": 442,
+      "source": "css/css-anchor-position/chained-anchor-through-ancestor-scrolled.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -96765,6 +97251,15 @@
     },
     {
       "detail": "",
+      "id": "50d8d7db4946c22c",
+      "kind": "style-block",
+      "offset": 453,
+      "source": "css/css-break/webkit-box-decoration-break-clone-inline-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "d32b40dadf06913a",
       "kind": "style-block",
       "offset": 679,
@@ -98335,6 +98830,114 @@
       "kind": "style-block",
       "offset": 646,
       "source": "css/css-shapes/shape-outside-invalid-ellipse-006.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "935d7e84fd20b5c2",
+      "kind": "declaration",
+      "offset": 3271,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8b2c22ebe94518e5",
+      "kind": "declaration",
+      "offset": 3338,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0a4ddbaa7307dda8",
+      "kind": "declaration",
+      "offset": 3405,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "70b0583031230d8d",
+      "kind": "declaration",
+      "offset": 3466,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d4c0589c80c38b41",
+      "kind": "declaration",
+      "offset": 3533,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a81a7bfcc56dc180",
+      "kind": "declaration",
+      "offset": 3603,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9876513ec4188a97",
+      "kind": "declaration",
+      "offset": 3823,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8adaa12febc9ffdf",
+      "kind": "declaration",
+      "offset": 3906,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9bdf3e9bcb53968a",
+      "kind": "declaration",
+      "offset": 4054,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "aac7be6d1bd425f6",
+      "kind": "declaration",
+      "offset": 4145,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0d831bd8fd2273cc",
+      "kind": "declaration",
+      "offset": 4251,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b126962c009d00d6",
+      "kind": "declaration",
+      "offset": 3745,
+      "source": "css/css-counter-styles/predefined-counter-style-names-parsing.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -102408,6 +103011,15 @@
     },
     {
       "detail": "",
+      "id": "de3c56b93decce34",
+      "kind": "style-block",
+      "offset": 434,
+      "source": "css/cssom-view/focused-text-field-resize-does-not-scroll-viewport.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "fc7ed27cd7c464af",
       "kind": "style-block",
       "offset": 538,
@@ -105279,18 +105891,18 @@
     },
     {
       "detail": "",
-      "id": "8b6457c66d7daa8a",
+      "id": "5312f928336d0a76",
       "kind": "style-block",
-      "offset": 484,
+      "offset": 557,
       "source": "css/css-borders/border-radius-greater-than-width.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "e5e35129f097ad83",
+      "id": "55b997b6c0c02e03",
       "kind": "style-block",
-      "offset": 705,
+      "offset": 736,
       "source": "css/css-borders/border-radius-clip-002.htm",
       "status": "pass",
       "suite": "wpt-css"
@@ -110337,6 +110949,15 @@
     },
     {
       "detail": "",
+      "id": "53e92903d3bfdba7",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-backgrounds/background-size-046.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "c083552c34bc2cc4",
       "kind": "style-block",
       "offset": 646,
@@ -111115,6 +111736,15 @@
       "kind": "style-block",
       "offset": 241,
       "source": "css/css-backgrounds/background-image-centered.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "830653bb159615a0",
+      "kind": "style-block",
+      "offset": 557,
+      "source": "css/css-backgrounds/background-size-045.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -122559,7 +123189,7 @@
     },
     {
       "detail": "",
-      "id": "cc9862fd777dbbe3",
+      "id": "4cc719d749081f08",
       "kind": "declaration",
       "offset": 570,
       "source": "css/css-text/parsing/word-break-computed.html",
@@ -122568,18 +123198,27 @@
     },
     {
       "detail": "",
-      "id": "fdd0f56487afd6ca",
+      "id": "c4c8315b99bf2a90",
       "kind": "declaration",
-      "offset": 618,
+      "offset": 620,
       "source": "css/css-text/parsing/word-break-computed.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "63913762f97516fd",
+      "id": "006358f579bbb456",
       "kind": "declaration",
-      "offset": 667,
+      "offset": 668,
+      "source": "css/css-text/parsing/word-break-computed.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0b4b88ddac8001a9",
+      "kind": "declaration",
+      "offset": 717,
       "source": "css/css-text/parsing/word-break-computed.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -124116,9 +124755,9 @@
     },
     {
       "detail": "",
-      "id": "247a1d16fe587236",
+      "id": "7b437f04a81386a5",
       "kind": "declaration",
-      "offset": 661,
+      "offset": 722,
       "source": "css/css-text/parsing/word-break-valid.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -126960,6 +127599,15 @@
     },
     {
       "detail": "",
+      "id": "01c83fe9e821161a",
+      "kind": "style-block",
+      "offset": 536,
+      "source": "css/css-text/white-space/tab-stop-threshold-008.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "3a1db51c378e32a2",
       "kind": "style-block",
       "offset": 1015,
@@ -127752,6 +128400,24 @@
     },
     {
       "detail": "",
+      "id": "6883b176a7970715",
+      "kind": "style-block",
+      "offset": 475,
+      "source": "css/css-text/white-space/trailing-ogham-006.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f0ed95d38faca7de",
+      "kind": "style-block",
+      "offset": 499,
+      "source": "css/css-text/white-space/trailing-ogham-004.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "9321f39f5afb5d57",
       "kind": "style-block",
       "offset": 245,
@@ -127765,6 +128431,15 @@
       "kind": "style-block",
       "offset": 1100,
       "source": "css/css-text/white-space/white-space-pre-wrap-trailing-spaces-007.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "00e96e3dc16f714c",
+      "kind": "style-block",
+      "offset": 409,
+      "source": "css/css-text/white-space/trailing-ogham-007.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -131739,6 +132414,15 @@
     },
     {
       "detail": "",
+      "id": "316c8835f547446d",
+      "kind": "style-block",
+      "offset": 585,
+      "source": "css/css-text/word-break/word-break-keep-hangul-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "ab2fdf0597404cd5",
       "kind": "style-block",
       "offset": 773,
@@ -133503,6 +134187,15 @@
     },
     {
       "detail": "",
+      "id": "0b7b89fc38b65466",
+      "kind": "style-block",
+      "offset": 152,
+      "source": "css/css-text/word-break/reference/word-break-keep-hangul-ref-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "408fd532ea3189b9",
       "kind": "style-block",
       "offset": 158,
@@ -135091,6 +135784,15 @@
       "kind": "style-block",
       "offset": 154,
       "source": "css/css-text/white-space/reference/white-space-intrinsic-size-004-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0714b11beb40f27d",
+      "kind": "style-block",
+      "offset": 108,
+      "source": "css/css-text/white-space/reference/tab-stop-threshold-008-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -138843,6 +139545,51 @@
       "id": "67f578532cb25c55",
       "kind": "style-block",
       "offset": 5654,
+      "source": "css/css-mixins/functions/function-attr.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3afd0e5d391b4421",
+      "kind": "style-block",
+      "offset": 6023,
+      "source": "css/css-mixins/functions/function-attr.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "44b2367cf66d4761",
+      "kind": "style-block",
+      "offset": 6332,
+      "source": "css/css-mixins/functions/function-attr.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ea398f7af5cc14ec",
+      "kind": "style-block",
+      "offset": 6625,
+      "source": "css/css-mixins/functions/function-attr.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a21308766642e688",
+      "kind": "style-block",
+      "offset": 6917,
+      "source": "css/css-mixins/functions/function-attr.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d794af465c8aefda",
+      "kind": "style-block",
+      "offset": 7229,
       "source": "css/css-mixins/functions/function-attr.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -145482,9 +146229,9 @@
     },
     {
       "detail": "",
-      "id": "71e178c10546fd7a",
+      "id": "976da29547acaa68",
       "kind": "style-block",
-      "offset": 227,
+      "offset": 228,
       "source": "css/css-borders/corner-shape/corner-shape-video-border.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -147048,9 +147795,9 @@
     },
     {
       "detail": "",
-      "id": "eb55c642ca025878",
+      "id": "ac6823d9d4980422",
       "kind": "style-block",
-      "offset": 564,
+      "offset": 565,
       "source": "css/css-borders/border-shape/border-shape-overflow-child-clip.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -147133,6 +147880,15 @@
       "kind": "style-block",
       "offset": 388,
       "source": "css/css-borders/border-shape/border-shape-outline-with-border-double-ellipse.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "751782345da20368",
+      "kind": "style-block",
+      "offset": 23,
+      "source": "css/css-borders/border-shape/border-shape-outline-double-path-opaque-border-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -147300,9 +148056,9 @@
     },
     {
       "detail": "",
-      "id": "d8bcdb3c75f7ec93",
+      "id": "8b9eed29c9be48c6",
       "kind": "style-block",
-      "offset": 384,
+      "offset": 387,
       "source": "css/css-borders/border-shape/border-shape-outline-auto-with-border.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -147426,6 +148182,15 @@
     },
     {
       "detail": "",
+      "id": "be2ea1ce1c173b22",
+      "kind": "style-block",
+      "offset": 552,
+      "source": "css/css-borders/border-shape/border-shape-overflow-composited-descendant.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "c0b072dd8acc716d",
       "kind": "style-block",
       "offset": 97,
@@ -147543,10 +148308,19 @@
     },
     {
       "detail": "",
-      "id": "acd795b48f12d425",
+      "id": "e006a1afbcb0f8e5",
       "kind": "style-block",
-      "offset": 360,
+      "offset": 362,
       "source": "css/css-borders/border-shape/border-shape-outline-auto.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "64cdcd1a1cab14ce",
+      "kind": "style-block",
+      "offset": 428,
+      "source": "css/css-borders/border-shape/border-shape-outline-double-path-opaque-border.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -147592,15 +148366,6 @@
       "kind": "style-block",
       "offset": 112,
       "source": "css/css-borders/border-shape/border-shape-outline-auto-forms-ref.html",
-      "status": "pass",
-      "suite": "wpt-css"
-    },
-    {
-      "detail": "",
-      "id": "c0f82f699029f40c",
-      "kind": "style-block",
-      "offset": 23,
-      "source": "css/css-borders/border-shape/border-shape-outline-double-path-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -147786,18 +148551,18 @@
     },
     {
       "detail": "",
-      "id": "586edfa89dd85690",
+      "id": "592d8a174e370f72",
       "kind": "style-block",
-      "offset": 492,
+      "offset": 493,
       "source": "css/css-borders/border-shape/border-shape-overflow-replaced-canvas.html",
       "status": "pass",
       "suite": "wpt-css"
     },
     {
       "detail": "",
-      "id": "4d1d577beeae3011",
+      "id": "85d43f1f0f723148",
       "kind": "style-block",
-      "offset": 383,
+      "offset": 385,
       "source": "css/css-borders/border-shape/border-shape-outline-auto-forms.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -147817,6 +148582,15 @@
       "kind": "style-block",
       "offset": 165,
       "source": "css/css-borders/border-shape/border-shape-combined-shadow.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f4dfb36748266abd",
+      "kind": "style-block",
+      "offset": 214,
+      "source": "css/css-borders/border-shape/border-shape-overflow-composited-descendant-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -147921,9 +148695,9 @@
     },
     {
       "detail": "",
-      "id": "fdae8232b759663d",
+      "id": "c1499308e0ca74a4",
       "kind": "style-block",
-      "offset": 487,
+      "offset": 488,
       "source": "css/css-borders/border-shape/border-shape-overflow-replaced-img.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -157272,6 +158046,24 @@
     },
     {
       "detail": "",
+      "id": "34e9cd0a9f7baacb",
+      "kind": "style-block",
+      "offset": 608,
+      "source": "css/css-counter-styles/trad-chinese/counter-trad-chinese.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c83c0cc4a6942af4",
+      "kind": "style-block",
+      "offset": 128,
+      "source": "css/css-counter-styles/trad-chinese/counter-trad-chinese-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "7673a2e11ba80e94",
       "kind": "style-block",
       "offset": 563,
@@ -157281,10 +158073,28 @@
     },
     {
       "detail": "",
+      "id": "91903295dd20651e",
+      "kind": "style-block",
+      "offset": 593,
+      "source": "css/css-counter-styles/cjk-ideographic/counter-cjk-ideographic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "b091b18334fe7e4b",
       "kind": "style-block",
       "offset": 132,
       "source": "css/css-counter-styles/cjk-ideographic/counter-cjk-ideographic-extended-range-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2a69b39396f0ceda",
+      "kind": "style-block",
+      "offset": 488,
+      "source": "css/css-counter-styles/lower-alpha/counter-lower-alpha.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -157344,6 +158154,15 @@
     },
     {
       "detail": "",
+      "id": "2a18790e3dfe34bb",
+      "kind": "style-block",
+      "offset": 533,
+      "source": "css/css-counter-styles/hebrew/counter-hebrew-range.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "1650f87564902663",
       "kind": "style-block",
       "offset": 652,
@@ -157357,6 +158176,33 @@
       "kind": "style-block",
       "offset": 612,
       "source": "css/css-counter-styles/hebrew/counter-hebrew-nested.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "874bdaf4aa88fd31",
+      "kind": "style-block",
+      "offset": 472,
+      "source": "css/css-counter-styles/decimal/counter-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b2d44b0585fdb8b6",
+      "kind": "style-block",
+      "offset": 587,
+      "source": "css/css-counter-styles/japanese/counter-japanese.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ea833c4bddf4f9cb",
+      "kind": "style-block",
+      "offset": 488,
+      "source": "css/css-counter-styles/upper-alpha/counter-upper-alpha.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -157393,6 +158239,15 @@
       "kind": "style-block",
       "offset": 552,
       "source": "css/css-counter-styles/upper-roman/css3-counter-styles-025.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "de2d3645e16e81a8",
+      "kind": "style-block",
+      "offset": 556,
+      "source": "css/css-counter-styles/upper-roman/counter-upper-roman-range.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -157470,6 +158325,15 @@
     },
     {
       "detail": "",
+      "id": "cc4f6cdacfd8bfd9",
+      "kind": "style-block",
+      "offset": 603,
+      "source": "css/css-counter-styles/korean-hanja/counter-korean-hanja.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "d19174ab38d5142f",
       "kind": "style-block",
       "offset": 499,
@@ -157501,6 +158365,15 @@
       "kind": "style-block",
       "offset": 487,
       "source": "css/css-counter-styles/lower-armenian/css3-counter-styles-114.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "943635931457386b",
+      "kind": "style-block",
+      "offset": 565,
+      "source": "css/css-counter-styles/lower-armenian/counter-lower-armenian-range.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -157560,6 +158433,15 @@
     },
     {
       "detail": "",
+      "id": "bc43f64f97d25a83",
+      "kind": "style-block",
+      "offset": 556,
+      "source": "css/css-counter-styles/lower-roman/counter-lower-roman-range.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "73bff777696187dd",
       "kind": "style-block",
       "offset": 367,
@@ -157596,10 +158478,1234 @@
     },
     {
       "detail": "",
+      "id": "4f012000817faa44",
+      "kind": "style-block",
+      "offset": 573,
+      "source": "css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-range.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "309e2c082be31106",
       "kind": "style-block",
       "offset": 200,
       "source": "css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e46198b40b7dce06",
+      "kind": "style-block",
+      "offset": 442,
+      "source": "css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2ad7692cc3fce330",
+      "kind": "style-block",
+      "offset": 597,
+      "source": "css/css-counter-styles/ready-made/counter-nko-cardinal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "63e539fee833a214",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-yemsa.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "60bf51951b20b1c9",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-blin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ac9f354d3a345f1c",
+      "kind": "style-block",
+      "offset": 567,
+      "source": "css/css-counter-styles/ready-made/counter-santali.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "95f6270b6db312da",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-circled-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0cb8df7016e6a897",
+      "kind": "style-block",
+      "offset": 580,
+      "source": "css/css-counter-styles/ready-made/counter-kashmiri.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "39aee727b82e9de7",
+      "kind": "style-block",
+      "offset": 630,
+      "source": "css/css-counter-styles/ready-made/counter-circled-korean-syllable.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "518350501044ae9c",
+      "kind": "style-block",
+      "offset": 610,
+      "source": "css/css-counter-styles/ready-made/counter-greek-upper-modern.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "4b408334f113391e",
+      "kind": "style-block",
+      "offset": 610,
+      "source": "css/css-counter-styles/ready-made/counter-upper-russian-full.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3f98ef1c3c7ce107",
+      "kind": "style-block",
+      "offset": 602,
+      "source": "css/css-counter-styles/ready-made/counter-circled-katakana.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3c667dcc40c96692",
+      "kind": "style-block",
+      "offset": 654,
+      "source": "css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0862bcfe7b4829cd",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-tigre.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "901565f1e6b63f4e",
+      "kind": "style-block",
+      "offset": 615,
+      "source": "css/css-counter-styles/ready-made/counter-greek-lower-ancient.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9a919d28fd66ad68",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-lower-bulgarian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f0960b4945497a32",
+      "kind": "style-block",
+      "offset": 562,
+      "source": "css/css-counter-styles/ready-made/counter-bangla.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "03c02f2c480ce0fc",
+      "kind": "style-block",
+      "offset": 618,
+      "source": "css/css-counter-styles/ready-made/counter-ethiopic-halehame-am.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8be65352cd07f490",
+      "kind": "style-block",
+      "offset": 599,
+      "source": "css/css-counter-styles/ready-made/counter-hanifi-rohingya.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "594a726e2194c5a5",
+      "kind": "style-block",
+      "offset": 571,
+      "source": "css/css-counter-styles/ready-made/counter-maithili.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "4644dacfb44e63ef",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-upper-russian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8d97392c731d746f",
+      "kind": "style-block",
+      "offset": 594,
+      "source": "css/css-counter-styles/ready-made/counter-dotted-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "21db2ff9f06bf49b",
+      "kind": "style-block",
+      "offset": 618,
+      "source": "css/css-counter-styles/ready-made/counter-lower-ukrainian-full.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7b2a7bdaaa69d19e",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-ethiopic-halehame.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "639f89b35ef9e272",
+      "kind": "style-block",
+      "offset": 614,
+      "source": "css/css-counter-styles/ready-made/counter-circled-upper-latin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6946a1c0762ba5b0",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-bamum.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "96ea97b972e94530",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-shan.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "dcfa4e8507147b2b",
+      "kind": "style-block",
+      "offset": 622,
+      "source": "css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "1e1383aecfbad7d7",
+      "kind": "style-block",
+      "offset": 596,
+      "source": "css/css-counter-styles/ready-made/counter-arabic-abjad.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "32dc7270c648e836",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-super-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "65921340707679d0",
+      "kind": "style-block",
+      "offset": 610,
+      "source": "css/css-counter-styles/ready-made/counter-greek-lower-modern.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e58241c4dd251126",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-dogri.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "04281b423e233728",
+      "kind": "style-block",
+      "offset": 571,
+      "source": "css/css-counter-styles/ready-made/counter-balinese.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "38494c5a4592974d",
+      "kind": "style-block",
+      "offset": 622,
+      "source": "css/css-counter-styles/ready-made/counter-fullwidth-upper-roman.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "32e2859e72b665bf",
+      "kind": "style-block",
+      "offset": 638,
+      "source": "css/css-counter-styles/ready-made/counter-parenthesized-lower-latin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e223ad4e8f190ddf",
+      "kind": "style-block",
+      "offset": 563,
+      "source": "css/css-counter-styles/ready-made/counter-harari.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2b5d8d72d73a9d6f",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-lower-belorussian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "acfc24bc3684732f",
+      "kind": "style-block",
+      "offset": 602,
+      "source": "css/css-counter-styles/ready-made/counter-upper-macedonian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9129f99f3de0b84c",
+      "kind": "style-block",
+      "offset": 582,
+      "source": "css/css-counter-styles/ready-made/counter-new-base-60.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "51abc9ac25675932",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-gedeo.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e5549b1513a4edee",
+      "kind": "style-block",
+      "offset": 558,
+      "source": "css/css-counter-styles/ready-made/counter-hindi.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "897daa17b11e8553",
+      "kind": "style-block",
+      "offset": 566,
+      "source": "css/css-counter-styles/ready-made/counter-punjabi.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "4d67235e676673dd",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-konso.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2865963a7af0a79f",
+      "kind": "style-block",
+      "offset": 618,
+      "source": "css/css-counter-styles/ready-made/counter-upper-ukrainian-full.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6ca8117faa8965ec",
+      "kind": "style-block",
+      "offset": 562,
+      "source": "css/css-counter-styles/ready-made/counter-binary.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "bbb2a6beecf33488",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-malayalam-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c560a878e819bcb8",
+      "kind": "style-block",
+      "offset": 564,
+      "source": "css/css-counter-styles/ready-made/counter-urdu.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "dbaeb74c276ce2bb",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-upper-hexadecimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "28aeecaab335a543",
+      "kind": "style-block",
+      "offset": 618,
+      "source": "css/css-counter-styles/ready-made/counter-upper-alpha-symbolic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "afaf1047d67536a2",
+      "kind": "style-block",
+      "offset": 558,
+      "source": "css/css-counter-styles/ready-made/counter-oromo.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "118afdfc9d0aaf34",
+      "kind": "style-block",
+      "offset": 610,
+      "source": "css/css-counter-styles/ready-made/counter-simple-upper-roman.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "63f8b4bf3cc6ebb8",
+      "kind": "style-block",
+      "offset": 610,
+      "source": "css/css-counter-styles/ready-made/counter-simple-lower-roman.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b7fa6b6128d088b7",
+      "kind": "style-block",
+      "offset": 563,
+      "source": "css/css-counter-styles/ready-made/counter-kebena.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "bbea945b05ba1edb",
+      "kind": "style-block",
+      "offset": 562,
+      "source": "css/css-counter-styles/ready-made/counter-sindhi.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "70c0f0f863eb810b",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-dizi.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "5b6cbe71c824af65",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-silti.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "1aaf6e2a77246d96",
+      "kind": "style-block",
+      "offset": 586,
+      "source": "css/css-counter-styles/ready-made/counter-telugu-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "78737e08a82b7bc8",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-kannada-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9bfe1ec047a971f9",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-saho.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e9bdb52a2dbd0198",
+      "kind": "style-block",
+      "offset": 554,
+      "source": "css/css-counter-styles/ready-made/counter-afar.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8da39fb26a7f624b",
+      "kind": "style-block",
+      "offset": 618,
+      "source": "css/css-counter-styles/ready-made/counter-lower-alpha-symbolic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "1dccd799cfe57cac",
+      "kind": "style-block",
+      "offset": 579,
+      "source": "css/css-counter-styles/ready-made/counter-lanna-hora.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e3a58b7204eca06c",
+      "kind": "style-block",
+      "offset": 626,
+      "source": "css/css-counter-styles/ready-made/counter-filled-circled-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "75a47dd8d62a15e9",
+      "kind": "style-block",
+      "offset": 571,
+      "source": "css/css-counter-styles/ready-made/counter-manipuri.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6e733c13f9650100",
+      "kind": "style-block",
+      "offset": 563,
+      "source": "css/css-counter-styles/ready-made/counter-sidama.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9610ccc6886671ee",
+      "kind": "style-block",
+      "offset": 615,
+      "source": "css/css-counter-styles/ready-made/counter-greek-upper-ancient.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2868f09120638ef2",
+      "kind": "style-block",
+      "offset": 578,
+      "source": "css/css-counter-styles/ready-made/counter-tally-mark.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "17f179aeed7f96ff",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-lower-ukrainian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3edef9672eb93fed",
+      "kind": "style-block",
+      "offset": 600,
+      "source": "css/css-counter-styles/ready-made/counter-persian-abjad.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "67e9a9e7bc0f3b4d",
+      "kind": "style-block",
+      "offset": 583,
+      "source": "css/css-counter-styles/ready-made/counter-nag-mundari.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "834bc60393da67c0",
+      "kind": "style-block",
+      "offset": 558,
+      "source": "css/css-counter-styles/ready-made/counter-octal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c51e246ec5ceb9ba",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-lower-russian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "267800feb1a5839f",
+      "kind": "style-block",
+      "offset": 567,
+      "source": "css/css-counter-styles/ready-made/counter-wolaita.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "16b06fd6cd39ca42",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-fullwidth-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ff48fdaf4003642f",
+      "kind": "style-block",
+      "offset": 608,
+      "source": "css/css-counter-styles/ready-made/counter-urdu-alphabetic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0d2a2f6751f104de",
+      "kind": "style-block",
+      "offset": 567,
+      "source": "css/css-counter-styles/ready-made/counter-kembata.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f948e4e0d4ab3eab",
+      "kind": "style-block",
+      "offset": 571,
+      "source": "css/css-counter-styles/ready-made/counter-ol-chiki.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "30edfffaf0d57881",
+      "kind": "style-block",
+      "offset": 567,
+      "source": "css/css-counter-styles/ready-made/counter-tai-lue.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "637bc277411118a7",
+      "kind": "style-block",
+      "offset": 563,
+      "source": "css/css-counter-styles/ready-made/counter-kunama.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9c491a4997537171",
+      "kind": "style-block",
+      "offset": 622,
+      "source": "css/css-counter-styles/ready-made/counter-fullwidth-lower-roman.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a4da633bdef70ad4",
+      "kind": "style-block",
+      "offset": 588,
+      "source": "css/css-counter-styles/ready-made/counter-urdu-abjad.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "938d0f4662de16dc",
+      "kind": "style-block",
+      "offset": 602,
+      "source": "css/css-counter-styles/ready-made/counter-hangul-consonant.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "373454ef933543cd",
+      "kind": "style-block",
+      "offset": 622,
+      "source": "css/css-counter-styles/ready-made/counter-parenthesized-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c074feafaa44d944",
+      "kind": "style-block",
+      "offset": 554,
+      "source": "css/css-counter-styles/ready-made/counter-odia.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "32959dc2629bbb56",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-upper-belorussian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6ebd4e0d767d6fb9",
+      "kind": "style-block",
+      "offset": 594,
+      "source": "css/css-counter-styles/ready-made/counter-cjk-tally-mark.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "57841ca4b70a4750",
+      "kind": "style-block",
+      "offset": 630,
+      "source": "css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "50d774596cd7e31f",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-circled-ideograph.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "cb4f2160b3bbf7b5",
+      "kind": "style-block",
+      "offset": 569,
+      "source": "css/css-counter-styles/ready-made/counter-adlam.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "847e902795bac6fe",
+      "kind": "style-block",
+      "offset": 634,
+      "source": "css/css-counter-styles/ready-made/counter-circled-korean-consonant.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f8bfb7c32182bf91",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-upper-ukrainian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f6814616991d5dec",
+      "kind": "style-block",
+      "offset": 630,
+      "source": "css/css-counter-styles/ready-made/counter-parenthesized-ideograph.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "9f70947a03344172",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-upper-oromo-qubee.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c5324fc27bd003de",
+      "kind": "style-block",
+      "offset": 578,
+      "source": "css/css-counter-styles/ready-made/counter-thai-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "4d3a96072ba0e80d",
+      "kind": "style-block",
+      "offset": 570,
+      "source": "css/css-counter-styles/ready-made/counter-sanskrit.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6eb15469b48608e4",
+      "kind": "style-block",
+      "offset": 570,
+      "source": "css/css-counter-styles/ready-made/counter-javanese.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a3f2c2ea8164b882",
+      "kind": "style-block",
+      "offset": 567,
+      "source": "css/css-counter-styles/ready-made/counter-hadiyya.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e549a58bbea40d91",
+      "kind": "style-block",
+      "offset": 574,
+      "source": "css/css-counter-styles/ready-made/counter-sundanese.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a53ddf29b7654368",
+      "kind": "style-block",
+      "offset": 563,
+      "source": "css/css-counter-styles/ready-made/counter-meetei.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0dc9bb4e40cc5678",
+      "kind": "style-block",
+      "offset": 579,
+      "source": "css/css-counter-styles/ready-made/counter-lanna-tham.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "408f469f9cd896ac",
+      "kind": "style-block",
+      "offset": 566,
+      "source": "css/css-counter-styles/ready-made/counter-marathi.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "09c6b17553781bd0",
+      "kind": "style-block",
+      "offset": 610,
+      "source": "css/css-counter-styles/ready-made/counter-lower-russian-full.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "08dcfc5d59a28715",
+      "kind": "style-block",
+      "offset": 622,
+      "source": "css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b2f2e069eec0c2cd",
+      "kind": "style-block",
+      "offset": 626,
+      "source": "css/css-counter-styles/ready-made/counter-double-circled-decimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "1ad3c6c9237781f8",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-upper-serbian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "845d07d3d8e67597",
+      "kind": "style-block",
+      "offset": 602,
+      "source": "css/css-counter-styles/ready-made/counter-korean-consonant.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "cd83d0f2cd7c7ed6",
+      "kind": "style-block",
+      "offset": 630,
+      "source": "css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7040911e871141e3",
+      "kind": "style-block",
+      "offset": 620,
+      "source": "css/css-counter-styles/ready-made/counter-persian-alphabetic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d0bd23b96fa17904",
+      "kind": "style-block",
+      "offset": 551,
+      "source": "css/css-counter-styles/ready-made/counter-ari.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c1f34fc97e62cdb3",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-korean-syllable.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0e0a1ab920ed0fa5",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-limbu.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3099de1a66205132",
+      "kind": "style-block",
+      "offset": 583,
+      "source": "css/css-counter-styles/ready-made/counter-warang-citi.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f0142e67876cf991",
+      "kind": "style-block",
+      "offset": 658,
+      "source": "css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e4095b0b2eef59e9",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-kaffa.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "86f593f5513014e6",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-ancient-tamil.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "40e307eacb8f8d21",
+      "kind": "style-block",
+      "offset": 567,
+      "source": "css/css-counter-styles/ready-made/counter-konkani.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "92426fbfcf97763b",
+      "kind": "style-block",
+      "offset": 562,
+      "source": "css/css-counter-styles/ready-made/counter-hangul.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c900d36127d35bf8",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-khmer-consonant.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "efa67d2ebab76567",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-lower-oromo-qubee.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "171bc706ce79f815",
+      "kind": "style-block",
+      "offset": 571,
+      "source": "css/css-counter-styles/ready-made/counter-kayah-li.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b49a2290a207c811",
+      "kind": "style-block",
+      "offset": 606,
+      "source": "css/css-counter-styles/ready-made/counter-lower-hexadecimal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a1335fc5e65ec81a",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-newa.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f3f651047ebee5f2",
+      "kind": "style-block",
+      "offset": 563,
+      "source": "css/css-counter-styles/ready-made/counter-lepcha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0a01ce6542bc22bf",
+      "kind": "style-block",
+      "offset": 559,
+      "source": "css/css-counter-styles/ready-made/counter-gumuz.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0377aea0e5d6114f",
+      "kind": "style-block",
+      "offset": 594,
+      "source": "css/css-counter-styles/ready-made/counter-gujarati-alpha.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a854ac7a5872f6d3",
+      "kind": "style-block",
+      "offset": 551,
+      "source": "css/css-counter-styles/ready-made/counter-mro.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d4c1fff8f5f118d3",
+      "kind": "style-block",
+      "offset": 614,
+      "source": "css/css-counter-styles/ready-made/counter-circled-lower-latin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a3f9a07fd3e6a7f3",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-bodo.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b5a776f8db1bc39f",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-cjk-stem-branch.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "74ee15b8e34f0165",
+      "kind": "style-block",
+      "offset": 602,
+      "source": "css/css-counter-styles/ready-made/counter-lower-macedonian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e4ab7d783ec255f7",
+      "kind": "style-block",
+      "offset": 590,
+      "source": "css/css-counter-styles/ready-made/counter-lower-serbian.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c85e657bd274e71f",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-meen.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6fa1b5a9a7670731",
+      "kind": "style-block",
+      "offset": 562,
+      "source": "css/css-counter-styles/ready-made/counter-zhuyin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e9e3c4790f2e0b6d",
+      "kind": "style-block",
+      "offset": 555,
+      "source": "css/css-counter-styles/ready-made/counter-agaw.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "f38a936b602f2fe0",
+      "kind": "style-block",
+      "offset": 604,
+      "source": "css/css-counter-styles/ready-made/counter-maghrebi-abjad.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8f53a58460b9c6aa",
+      "kind": "style-block",
+      "offset": 598,
+      "source": "css/css-counter-styles/ready-made/counter-upper-bulgarian.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -157767,6 +159873,24 @@
     },
     {
       "detail": "",
+      "id": "f355216ba0612f8f",
+      "kind": "style-block",
+      "offset": 311,
+      "source": "css/css-counter-styles/cssom/cssom-system-setter-3.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "cc4ef49ae6eac98f",
+      "kind": "style-block",
+      "offset": 365,
+      "source": "css/css-counter-styles/cssom/cssom-system-setter-getter.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "33abb5a77f529ef6",
       "kind": "style-block",
       "offset": 301,
@@ -157807,6 +159931,15 @@
       "kind": "style-block",
       "offset": 323,
       "source": "css/css-counter-styles/cssom/cssom-negative-setter-invalid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b79b8ff7e02e5b43",
+      "kind": "style-block",
+      "offset": 309,
+      "source": "css/css-counter-styles/cssom/cssom-system-setter-4.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -158109,6 +160242,15 @@
     },
     {
       "detail": "",
+      "id": "f6796151902fa546",
+      "kind": "style-block",
+      "offset": 553,
+      "source": "css/css-counter-styles/cjk-decimal/counter-cjk-decimal-range.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "813b5fa06f68e7dd",
       "kind": "style-block",
       "offset": 160,
@@ -158244,6 +160386,15 @@
     },
     {
       "detail": "",
+      "id": "31d4331bb2685070",
+      "kind": "style-block",
+      "offset": 565,
+      "source": "css/css-counter-styles/upper-armenian/counter-upper-armenian-range.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "12c2419bab03d748",
       "kind": "style-block",
       "offset": 439,
@@ -158365,6 +160516,24 @@
       "kind": "style-block",
       "offset": 384,
       "source": "css/css-counter-styles/counter-style-at-rule/system-symbolic-invalid.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "fe5b139debd0f533",
+      "kind": "style-block",
+      "offset": 531,
+      "source": "css/css-counter-styles/counter-style-at-rule/cascade-atomic.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "034bef704d4b8f4f",
+      "kind": "style-block",
+      "offset": 793,
+      "source": "css/css-counter-styles/counter-style-at-rule/cascade-atomic.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -158613,9 +160782,9 @@
     },
     {
       "detail": "",
-      "id": "48c5ba7c1b4fd265",
+      "id": "86e58562fa0455cd",
       "kind": "style-block",
-      "offset": 426,
+      "offset": 390,
       "source": "css/css-counter-styles/counter-style-at-rule/disclosure-styles.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -158635,6 +160804,15 @@
       "kind": "style-block",
       "offset": 147,
       "source": "css/css-counter-styles/counter-style-at-rule/disclosure-line-height-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "86ac01220d23d48f",
+      "kind": "style-block",
+      "offset": 726,
+      "source": "css/css-counter-styles/counter-style-at-rule/fallback-prefix-suffix.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -158703,6 +160881,15 @@
     },
     {
       "detail": "",
+      "id": "9b4835d33479ae52",
+      "kind": "style-block",
+      "offset": 276,
+      "source": "css/css-counter-styles/counter-style-at-rule/system-additive-large-value-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "658267d5bfadf8b7",
       "kind": "style-block",
       "offset": 306,
@@ -158716,6 +160903,15 @@
       "kind": "style-block",
       "offset": 381,
       "source": "css/css-counter-styles/counter-style-at-rule/descriptor-symbols.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7901fbb5a659b385",
+      "kind": "style-block",
+      "offset": 711,
+      "source": "css/css-counter-styles/counter-style-at-rule/system-extends-symbolic-glyph.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -158757,9 +160953,9 @@
     },
     {
       "detail": "",
-      "id": "6c807e78f56e25f6",
+      "id": "9d13757d6e281533",
       "kind": "style-block",
-      "offset": 298,
+      "offset": 262,
       "source": "css/css-counter-styles/counter-style-at-rule/disclosure-styles-ref.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -158788,6 +160984,15 @@
       "kind": "style-block",
       "offset": 190,
       "source": "css/css-counter-styles/counter-style-at-rule/descriptor-suffix-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "db4e94ea1ee0367f",
+      "kind": "style-block",
+      "offset": 276,
+      "source": "css/css-counter-styles/counter-style-at-rule/system-symbolic-large-value-crash.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -158824,6 +161029,15 @@
       "kind": "style-block",
       "offset": 360,
       "source": "css/css-counter-styles/counter-style-at-rule/system-fixed.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ab29ddef1df9b8b1",
+      "kind": "style-block",
+      "offset": 543,
+      "source": "css/css-counter-styles/counter-style-at-rule/descriptor-duplicate-and-unknown.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -158982,6 +161196,15 @@
     },
     {
       "detail": "",
+      "id": "c129c06fa9a80ef9",
+      "kind": "style-block",
+      "offset": 488,
+      "source": "css/css-counter-styles/upper-latin/counter-upper-latin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "cf6ccbdeed0e5cc6",
       "kind": "style-block",
       "offset": 389,
@@ -159072,6 +161295,24 @@
     },
     {
       "detail": "",
+      "id": "b23108200f18479e",
+      "kind": "style-block",
+      "offset": 534,
+      "source": "css/css-counter-styles/nko-ordinal/counter-nko-ordinal.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "13e93b80515dd8a6",
+      "kind": "style-block",
+      "offset": 488,
+      "source": "css/css-counter-styles/lower-latin/counter-lower-latin.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "9b031d96b9b541ea",
       "kind": "style-block",
       "offset": 247,
@@ -159103,6 +161344,33 @@
       "kind": "style-block",
       "offset": 417,
       "source": "css/css-counter-styles/tamil/css3-counter-styles-148.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "1c22db31dba29e20",
+      "kind": "style-block",
+      "offset": 608,
+      "source": "css/css-counter-styles/simp-chinese/counter-simp-chinese.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ec775031d2415285",
+      "kind": "style-block",
+      "offset": 612,
+      "source": "css/css-counter-styles/decimal-leading-zero/counter-decimal-leading-zero.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "409104ceea10a71d",
+      "kind": "style-block",
+      "offset": 547,
+      "source": "css/css-counter-styles/armenian/counter-armenian-range.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -159162,6 +161430,15 @@
     },
     {
       "detail": "",
+      "id": "4799a93679969ccb",
+      "kind": "style-block",
+      "offset": 607,
+      "source": "css/css-counter-styles/korean-hangul/counter-korean-hangul.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "423378aec8260323",
       "kind": "style-block",
       "offset": 495,
@@ -159175,6 +161452,15 @@
       "kind": "style-block",
       "offset": 488,
       "source": "css/css-counter-styles/georgian/css3-counter-styles-012-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c7c2ce1471ee4c62",
+      "kind": "style-block",
+      "offset": 547,
+      "source": "css/css-counter-styles/georgian/counter-georgian-range.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -168657,6 +170943,15 @@
     },
     {
       "detail": "",
+      "id": "ca24e6ace6766a86",
+      "kind": "style-block",
+      "offset": 373,
+      "source": "css/css-conditional/container-queries/collapsed-text-minmax-abspos-relayout.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "33d407c2dd380ccf",
       "kind": "style-block",
       "offset": 424,
@@ -170124,6 +172419,15 @@
     },
     {
       "detail": "",
+      "id": "4609a2df7512e690",
+      "kind": "style-block",
+      "offset": 114,
+      "source": "css/css-conditional/container-queries/crashtests/chrome-bug-591937781-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "1c7430d4bd63ec28",
       "kind": "style-block",
       "offset": 279,
@@ -170173,6 +172477,15 @@
       "kind": "style-block",
       "offset": 216,
       "source": "css/css-conditional/container-queries/crashtests/marker-gcs-after-disconnect-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "fcc66d53632d6cfe",
+      "kind": "style-block",
+      "offset": 76,
+      "source": "css/css-conditional/container-queries/crashtests/pseudo-element-disconnect-skipped-container-crash.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -173625,6 +175938,15 @@
     },
     {
       "detail": "",
+      "id": "7504e48ca57243f8",
+      "kind": "style-block",
+      "offset": 464,
+      "source": "css/css-break/grid/grid-lanes/column-fragmented-baselines-003.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "24e96ff8e4cf7a06",
       "kind": "style-block",
       "offset": 311,
@@ -173647,6 +175969,15 @@
       "kind": "style-block",
       "offset": 187,
       "source": "css/css-break/grid/grid-lanes/column-early-breaks-017-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "006d9110e532b214",
+      "kind": "style-block",
+      "offset": 463,
+      "source": "css/css-break/grid/grid-lanes/column-fragmented-baselines-004.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -173899,6 +176230,15 @@
       "kind": "style-block",
       "offset": 393,
       "source": "css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-008.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "bd29ce139b2cdc68",
+      "kind": "style-block",
+      "offset": 46,
+      "source": "css/css-break/grid/grid-lanes/column-fragmented-baselines-003-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -174250,6 +176590,15 @@
       "kind": "style-block",
       "offset": 412,
       "source": "css/css-break/grid/grid-lanes/column-grid-lanes-oof-fragmentation-010.tentative.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a0b15bd5950718a2",
+      "kind": "style-block",
+      "offset": 46,
+      "source": "css/css-break/grid/grid-lanes/column-fragmented-baselines-004-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -185712,6 +188061,24 @@
     },
     {
       "detail": "",
+      "id": "b5d48c8d933c5f8b",
+      "kind": "style-block",
+      "offset": 524,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ccf8eeb8904084f2",
+      "kind": "style-block",
+      "offset": 524,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "39d2155b4599b666",
       "kind": "style-block",
       "offset": 474,
@@ -185784,6 +188151,15 @@
     },
     {
       "detail": "",
+      "id": "bcd87fce0d9fd5c7",
+      "kind": "style-block",
+      "offset": 149,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "33d756da8445fdeb",
       "kind": "style-block",
       "offset": 484,
@@ -185811,6 +188187,33 @@
     },
     {
       "detail": "",
+      "id": "cebe19cf44ee3a1f",
+      "kind": "style-block",
+      "offset": 508,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "01c6d48cf8b32733",
+      "kind": "style-block",
+      "offset": 161,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3391942614507bd6",
+      "kind": "style-block",
+      "offset": 634,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "cf267be6d01e1133",
       "kind": "style-block",
       "offset": 491,
@@ -185833,6 +188236,15 @@
       "kind": "style-block",
       "offset": 462,
       "source": "css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-007.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "40cee9d6bc17dde9",
+      "kind": "style-block",
+      "offset": 528,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -185901,6 +188313,15 @@
     },
     {
       "detail": "",
+      "id": "c6a71f3e73fbb81b",
+      "kind": "style-block",
+      "offset": 153,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "19c6b583347d406a",
       "kind": "style-block",
       "offset": 139,
@@ -185923,6 +188344,15 @@
       "kind": "style-block",
       "offset": 485,
       "source": "css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-009.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ca975505e4ef7372",
+      "kind": "style-block",
+      "offset": 158,
+      "source": "css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -187953,6 +190383,15 @@
     },
     {
       "detail": "",
+      "id": "24f2633356550d93",
+      "kind": "style-block",
+      "offset": 765,
+      "source": "css/css-contain/content-visibility/content-visibility-auto-single-axis-overflow-clip.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "ec20d9fbc5354b28",
       "kind": "style-block",
       "offset": 751,
@@ -188020,6 +190459,15 @@
       "kind": "style-block",
       "offset": 530,
       "source": "css/css-contain/content-visibility/content-visibility-012.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8f324f0b79efb2ee",
+      "kind": "style-block",
+      "offset": 343,
+      "source": "css/css-contain/content-visibility/content-visibility-movebefore-view-transition.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -188286,6 +190734,15 @@
     },
     {
       "detail": "",
+      "id": "f78a0b9b1b5c3170",
+      "kind": "style-block",
+      "offset": 318,
+      "source": "css/css-contain/content-visibility/content-visibility-hidden-relayout-boundary-oof.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "c0409d622b03d81e",
       "kind": "style-block",
       "offset": 478,
@@ -188497,6 +190954,15 @@
       "kind": "style-block",
       "offset": 1119,
       "source": "css/css-contain/content-visibility/content-visibility-auto-with-inline-size-containment.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "fadf4aec2a487e65",
+      "kind": "style-block",
+      "offset": 522,
+      "source": "css/css-contain/content-visibility/content-visibility-align-content-crash.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -188866,6 +191332,24 @@
       "kind": "style-block",
       "offset": 652,
       "source": "css/css-contain/content-visibility/content-visibility-style-containment-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c3def92168a79ef5",
+      "kind": "style-block",
+      "offset": 340,
+      "source": "css/css-contain/content-visibility/content-visibility-auto-focus-node-moves.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "cc6d43ff1cf588f4",
+      "kind": "style-block",
+      "offset": 2739,
+      "source": "css/css-contain/content-visibility/content-visibility-auto-focus-node-moves.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -192570,6 +195054,15 @@
     },
     {
       "detail": "",
+      "id": "04462cee81465a72",
+      "kind": "style-block",
+      "offset": 551,
+      "source": "css/CSS2/linebox/vertical-align-top-bottom-aligned-subtree-line-box.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "1f96c971b7008565",
       "kind": "style-block",
       "offset": 231,
@@ -192583,6 +195076,15 @@
       "kind": "style-block",
       "offset": 88,
       "source": "css/CSS2/linebox/vertical-align-negative-leading-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "50a6119d62d40841",
+      "kind": "style-block",
+      "offset": 23,
+      "source": "css/CSS2/linebox/vertical-align-top-bottom-aligned-subtree-line-box-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -192646,6 +195148,15 @@
       "kind": "style-block",
       "offset": 118,
       "source": "css/CSS2/linebox/split-inline-borders-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2ca4288617bf4d36",
+      "kind": "style-block",
+      "offset": 562,
+      "source": "css/CSS2/linebox/vertical-align-top-bottom-aligned-subtree-nested.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -197497,6 +200008,15 @@
     },
     {
       "detail": "",
+      "id": "8d0ad63b9e7ccbe6",
+      "kind": "style-block",
+      "offset": 372,
+      "source": "css/css-values/calc-size/calc-size-flex-010.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "acbbed31425da393",
       "kind": "style-block",
       "offset": 240,
@@ -197519,6 +200039,15 @@
       "kind": "style-block",
       "offset": 289,
       "source": "css/css-values/calc-size/calc-size-table.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b21c319959933493",
+      "kind": "style-block",
+      "offset": 357,
+      "source": "css/css-values/calc-size/calc-size-min-max-sizes-007.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -197866,10 +200395,37 @@
     },
     {
       "detail": "",
+      "id": "c37184ac3ca1d993",
+      "kind": "style-block",
+      "offset": 37,
+      "source": "css/filter-effects/reference/reference-filter-geometry-008-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "36e01b97b8931a93",
       "kind": "style-block",
       "offset": 117,
       "source": "css/filter-effects/reference/filter-with-mix-blend-mode-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a1f64e10e0616612",
+      "kind": "style-block",
+      "offset": 39,
+      "source": "css/filter-effects/reference/reference-filter-geometry-002-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "1f1151614d391451",
+      "kind": "style-block",
+      "offset": 37,
+      "source": "css/filter-effects/reference/reference-filter-geometry-006-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -197897,6 +200453,15 @@
       "kind": "style-block",
       "offset": 23,
       "source": "css/filter-effects/reference/effect-reference-obb-dimensions-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "78d72831b9615665",
+      "kind": "style-block",
+      "offset": 100,
+      "source": "css/filter-effects/reference/reference-filter-geometry-007-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -197983,6 +200548,15 @@
     },
     {
       "detail": "",
+      "id": "07c8c377a37360a1",
+      "kind": "style-block",
+      "offset": 100,
+      "source": "css/filter-effects/reference/reference-filter-geometry-005-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "e9d73e45074955e7",
       "kind": "style-block",
       "offset": 101,
@@ -198059,6 +200633,15 @@
       "kind": "style-block",
       "offset": 287,
       "source": "css/filter-effects/reference/filter-region-negative-positioned-child-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "d22ee88d2e90c0aa",
+      "kind": "style-block",
+      "offset": 39,
+      "source": "css/filter-effects/reference/reference-filter-geometry-004-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -203959,6 +206542,15 @@
     },
     {
       "detail": "",
+      "id": "1dd36f3ca1f02275",
+      "kind": "style-block",
+      "offset": 550,
+      "source": "css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "dc865a03ded0671c",
       "kind": "style-block",
       "offset": 378,
@@ -204107,6 +206699,15 @@
       "kind": "style-block",
       "offset": 531,
       "source": "css/css-highlight-api/painting/custom-highlight-painting-text-decoration-dynamic-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "8eb8cdcdda9f71e4",
+      "kind": "style-block",
+      "offset": 129,
+      "source": "css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -209512,6 +212113,15 @@
     },
     {
       "detail": "",
+      "id": "549d1a48f523f697",
+      "kind": "style-block",
+      "offset": 176,
+      "source": "css/css-content/reference/quotes-036-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "b94b4457dcc37364",
       "kind": "style-block",
       "offset": 179,
@@ -209885,6 +212495,15 @@
       "kind": "style-block",
       "offset": 261,
       "source": "css/css-masking/hit-test/clip-path-svg-geometry-box.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "83136665a3be22b6",
+      "kind": "style-block",
+      "offset": 1027,
+      "source": "css/css-masking/hit-test/clip-path-attribute-local-url-with-base-001.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -214318,6 +216937,15 @@
     },
     {
       "detail": "",
+      "id": "903f693ed4264ed6",
+      "kind": "style-block",
+      "offset": 212,
+      "source": "css/css-masking/clip-path/clip-path-document-element-dynamic-resource-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "c41187315a32af5c",
       "kind": "style-block",
       "offset": 23,
@@ -215096,6 +217724,15 @@
       "kind": "style-block",
       "offset": 322,
       "source": "css/css-masking/clip-path/clip-path-inline-004.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "01bfa2eb0b976e32",
+      "kind": "style-block",
+      "offset": 764,
+      "source": "css/css-masking/clip-path/clip-path-svg-child-transform-origin-hittest.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -221707,7 +224344,7 @@
     },
     {
       "detail": "",
-      "id": "811652b2655dadd3",
+      "id": "1e782d9b75d861a4",
       "kind": "declaration",
       "offset": 1181,
       "source": "css/css-images/parsing/image-resolution-valid.html",
@@ -221716,18 +224353,9 @@
     },
     {
       "detail": "",
-      "id": "9d4c7f5793c75c3d",
+      "id": "d48c580df1fb2dbb",
       "kind": "declaration",
-      "offset": 1245,
-      "source": "css/css-images/parsing/image-resolution-valid.html",
-      "status": "pass",
-      "suite": "wpt-css"
-    },
-    {
-      "detail": "",
-      "id": "fec5e388def0a41f",
-      "kind": "declaration",
-      "offset": 1321,
+      "offset": 1257,
       "source": "css/css-images/parsing/image-resolution-valid.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -224474,6 +227102,15 @@
       "kind": "style-block",
       "offset": 107,
       "source": "css/css-pseudo/crashtests/chrome-536997542-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "58e35c263f3ec9ad",
+      "kind": "style-block",
+      "offset": 101,
+      "source": "css/css-pseudo/crashtests/first-letter-pseudo-content-change.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -230158,6 +232795,15 @@
     },
     {
       "detail": "",
+      "id": "ef5361947cd40d40",
+      "kind": "style-block",
+      "offset": 358,
+      "source": "css/css-inline/text-box-trim/text-box-trim-on-input.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "e5755ded713c0e8c",
       "kind": "style-block",
       "offset": 372,
@@ -234658,6 +237304,15 @@
     },
     {
       "detail": "",
+      "id": "16ed8b028ca9137a",
+      "kind": "style-block",
+      "offset": 23,
+      "source": "css/css-sizing/aspect-ratio/grid-aspect-ratio-automatic-minimum-in-definite-height-grid-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "785a89357bba1a83",
       "kind": "style-block",
       "offset": 46,
@@ -235103,6 +237758,15 @@
       "kind": "style-block",
       "offset": 446,
       "source": "css/css-sizing/aspect-ratio/fieldset-element-002.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a43b88bf3cd64154",
+      "kind": "style-block",
+      "offset": 488,
+      "source": "css/css-sizing/aspect-ratio/grid-aspect-ratio-automatic-minimum-in-definite-height-grid.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -254584,6 +257248,15 @@
     },
     {
       "detail": "",
+      "id": "10a5843379c78c16",
+      "kind": "style-block",
+      "offset": 661,
+      "source": "css/css-grid/grid-items/grid-item-dynamic-abspos-child-006.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "be5544ea2e1fd71f",
       "kind": "style-block",
       "offset": 149,
@@ -255574,6 +258247,15 @@
     },
     {
       "detail": "",
+      "id": "2073df460464b4ee",
+      "kind": "style-block",
+      "offset": 638,
+      "source": "css/css-grid/grid-items/grid-item-dynamic-abspos-child-007.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "2961260d2c4b41af",
       "kind": "style-block",
       "offset": 677,
@@ -255803,6 +258485,15 @@
       "kind": "style-block",
       "offset": 370,
       "source": "css/css-grid/grid-items/grid-items-painting-order-dom-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "723a917214834788",
+      "kind": "style-block",
+      "offset": 646,
+      "source": "css/css-grid/grid-items/grid-item-dynamic-abspos-child-003.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -256195,6 +258886,15 @@
     },
     {
       "detail": "",
+      "id": "e8b975a97a3d1fcf",
+      "kind": "style-block",
+      "offset": 624,
+      "source": "css/css-grid/grid-items/grid-item-dynamic-abspos-child-002.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "7faed6f18c08cada",
       "kind": "style-block",
       "offset": 534,
@@ -256258,6 +258958,15 @@
     },
     {
       "detail": "",
+      "id": "6956f62af1acc9e4",
+      "kind": "style-block",
+      "offset": 687,
+      "source": "css/css-grid/grid-items/grid-item-dynamic-abspos-child-004.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "e5972bf6408c061b",
       "kind": "style-block",
       "offset": 659,
@@ -256271,6 +258980,15 @@
       "kind": "style-block",
       "offset": 149,
       "source": "css/css-grid/grid-items/grid-item-border-padding-003.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "df55f39bb9eca6a8",
+      "kind": "style-block",
+      "offset": 594,
+      "source": "css/css-grid/grid-items/grid-item-dynamic-abspos-child-001.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -257945,6 +260663,15 @@
       "kind": "style-block",
       "offset": 819,
       "source": "css/css-grid/alignment/grid-self-alignment-positioned-items-with-margin-border-padding-005.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a0792853db603073",
+      "kind": "style-block",
+      "offset": 637,
+      "source": "css/css-grid/alignment/grid-container-baseline-item-without-baseline-001.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -260092,6 +262819,15 @@
     },
     {
       "detail": "",
+      "id": "0dd7060d56270429",
+      "kind": "style-block",
+      "offset": 178,
+      "source": "css/css-grid/alignment/grid-container-baseline-inline-block-first-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "7cd3312afa455400",
       "kind": "style-block",
       "offset": 800,
@@ -260452,6 +263188,15 @@
     },
     {
       "detail": "",
+      "id": "cb6353575aaff205",
+      "kind": "style-block",
+      "offset": 713,
+      "source": "css/css-grid/alignment/grid-container-baseline-inline-block-first-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "bb4331b7699de8f9",
       "kind": "style-block",
       "offset": 844,
@@ -260474,6 +263219,15 @@
       "kind": "style-block",
       "offset": 675,
       "source": "css/css-grid/alignment/grid-content-distribution-015.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2b2b1a2822ecf348",
+      "kind": "style-block",
+      "offset": 189,
+      "source": "css/css-grid/alignment/grid-container-baseline-item-without-baseline-001-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -261302,6 +264056,15 @@
       "kind": "style-block",
       "offset": 252,
       "source": "css/css-grid/grid-model/grid-container-percentage-padding-in-grid-area-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "cb5e6bf3ceff6f36",
+      "kind": "style-block",
+      "offset": 427,
+      "source": "css/css-grid/grid-model/grid-scrollable-overflow-dynamic-transform-001.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -263719,6 +266482,15 @@
     },
     {
       "detail": "",
+      "id": "5b545bfecd9b5426",
+      "kind": "style-block",
+      "offset": 64,
+      "source": "css/css-grid/grid-lanes/baseline/column-grid-lanes-container-baseline-010-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "374ebb4a33771f61",
       "kind": "style-block",
       "offset": 131,
@@ -263836,9 +266608,9 @@
     },
     {
       "detail": "",
-      "id": "66cb6277eb95391f",
+      "id": "8c399a0d07ebe570",
       "kind": "style-block",
-      "offset": 381,
+      "offset": 384,
       "source": "css/css-grid/grid-lanes/baseline/column-grid-lanes-container-baseline-003b.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -263849,6 +266621,15 @@
       "kind": "style-block",
       "offset": 386,
       "source": "css/css-grid/grid-lanes/baseline/grid-lanes-grid-item-content-baseline-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ef2921beb3fe084b",
+      "kind": "style-block",
+      "offset": 630,
+      "source": "css/css-grid/grid-lanes/baseline/column-grid-lanes-container-baseline-010.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -272161,7 +274942,7 @@
     },
     {
       "detail": "",
-      "id": "db3fce21db774708",
+      "id": "45909209859f0788",
       "kind": "style-block",
       "offset": 484,
       "source": "css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/row/independent-formatting-context.html",
@@ -272206,7 +274987,7 @@
     },
     {
       "detail": "",
-      "id": "5006b3bdb4121b92",
+      "id": "293273e5fa2caa40",
       "kind": "style-block",
       "offset": 63,
       "source": "css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/row/grid-lanes-subgrid-002a-ref.html",
@@ -272242,7 +275023,7 @@
     },
     {
       "detail": "",
-      "id": "f419f5114dcc567c",
+      "id": "57c875d4b52cca16",
       "kind": "style-block",
       "offset": 487,
       "source": "css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/independent-formatting-context.html",
@@ -284032,6 +286813,15 @@
     },
     {
       "detail": "",
+      "id": "c1daa2218eed0de8",
+      "kind": "style-block",
+      "offset": 394,
+      "source": "css/selectors/invalidation/attribute-added-and-removed.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "67a148c51aedaacd",
       "kind": "style-block",
       "offset": 416,
@@ -284090,6 +286880,15 @@
       "kind": "style-block",
       "offset": 325,
       "source": "css/selectors/invalidation/part-pseudo.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7db82fa3a13b97c6",
+      "kind": "style-block",
+      "offset": 383,
+      "source": "css/selectors/invalidation/input-children-changed.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -284473,6 +287272,15 @@
     },
     {
       "detail": "",
+      "id": "2d366b8585fa8698",
+      "kind": "style-block",
+      "offset": 317,
+      "source": "css/selectors/invalidation/empty-pseudo-child-changes.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "9e43aa0e1abcf01d",
       "kind": "style-block",
       "offset": 358,
@@ -284540,6 +287348,15 @@
       "kind": "style-block",
       "offset": 395,
       "source": "css/selectors/invalidation/subject-has-invalidation-with-display-none-anchor-element.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "569db8c80b3b5fb9",
+      "kind": "style-block",
+      "offset": 541,
+      "source": "css/selectors/invalidation/svg-mixed-case-attribute.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -284689,6 +287506,15 @@
     },
     {
       "detail": "",
+      "id": "dc59b99c665f2d81",
+      "kind": "style-block",
+      "offset": 611,
+      "source": "css/selectors/invalidation/svg-mixed-case-attribute-xml.xhtml",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "72b4227013b88995",
       "kind": "style-block",
       "offset": 501,
@@ -284806,6 +287632,15 @@
     },
     {
       "detail": "",
+      "id": "64611897e7083f0d",
+      "kind": "style-block",
+      "offset": 315,
+      "source": "css/selectors/invalidation/nth-child-of-checked.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "fd5ee2298ab64f24",
       "kind": "style-block",
       "offset": 409,
@@ -284896,6 +287731,15 @@
     },
     {
       "detail": "",
+      "id": "ee0b3190754633bc",
+      "kind": "style-block",
+      "offset": 387,
+      "source": "css/selectors/invalidation/id-added-and-removed.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "7463c29c1101c159",
       "kind": "style-block",
       "offset": 347,
@@ -284963,6 +287807,15 @@
       "kind": "style-block",
       "offset": 321,
       "source": "css/selectors/media/media-playing-paused-style-invalidation.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "87bb7ce02586775c",
+      "kind": "style-block",
+      "offset": 76,
+      "source": "css/selectors/crashtests/chrome-bug-594481666.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -285913,6 +288766,15 @@
     },
     {
       "detail": "",
+      "id": "554e2d62f723b003",
+      "kind": "style-block",
+      "offset": 532,
+      "source": "css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-007.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "9ec093e3f6df7d54",
       "kind": "style-block",
       "offset": 449,
@@ -286003,6 +288865,15 @@
     },
     {
       "detail": "",
+      "id": "20e73b285dd74cb7",
+      "kind": "style-block",
+      "offset": 707,
+      "source": "css/css-overflow/scroll-markers/scroll-button-event-related-targets.optional.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "2c15bad156f2bf85",
       "kind": "style-block",
       "offset": 875,
@@ -286016,6 +288887,15 @@
       "kind": "style-block",
       "offset": 168,
       "source": "css/css-overflow/scroll-markers/scroll-buttons-container-query-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "779cfbb25ca87b1b",
+      "kind": "style-block",
+      "offset": 280,
+      "source": "css/css-overflow/scroll-markers/scroll-marker-group-in-flex-intrinsic-sizing-crash.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -286223,6 +289103,24 @@
       "kind": "style-block",
       "offset": 258,
       "source": "css/css-overflow/scroll-markers/scroll-marker-group-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "14fc0838285d001c",
+      "kind": "style-block",
+      "offset": 415,
+      "source": "css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-005-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "337e480cc71de442",
+      "kind": "style-block",
+      "offset": 363,
+      "source": "css/css-overflow/scroll-markers/column-scroll-marker-in-flex-intrinsic-sizing.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -287299,6 +290197,15 @@
     },
     {
       "detail": "",
+      "id": "6d99effbdbe2faae",
+      "kind": "style-block",
+      "offset": 235,
+      "source": "css/css-overflow/scroll-markers/scroll-marker-as-ordered-list-item-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "d04f100bae0dbd96",
       "kind": "style-block",
       "offset": 475,
@@ -287636,6 +290543,15 @@
       "kind": "style-block",
       "offset": 449,
       "source": "css/css-overflow/scroll-markers/scroll-marker-activation-crash.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "99081759e5fbfbc3",
+      "kind": "style-block",
+      "offset": 929,
+      "source": "css/css-overflow/scroll-markers/scroll-button-event-related-targets.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -288424,9 +291340,9 @@
     },
     {
       "detail": "",
-      "id": "00de4945ad8afefc",
+      "id": "9784ad29a33a7c92",
       "kind": "style-block",
-      "offset": 754,
+      "offset": 727,
       "source": "css/css-overflow/line-clamp/block-ellipsis-016.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -288761,6 +291677,15 @@
       "kind": "style-block",
       "offset": 434,
       "source": "css/css-overflow/line-clamp/webkit-line-clamp-049.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7e2d147f329010c8",
+      "kind": "style-block",
+      "offset": 429,
+      "source": "css/css-overflow/line-clamp/line-clamp-form-input-003.tentative.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -289153,9 +292078,9 @@
     },
     {
       "detail": "",
-      "id": "dcbc92e73cf7a6df",
+      "id": "7750f1e0b71a3c1f",
       "kind": "style-block",
-      "offset": 544,
+      "offset": 492,
       "source": "css/css-overflow/line-clamp/block-ellipsis-025.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -290143,10 +293068,19 @@
     },
     {
       "detail": "",
-      "id": "07f02f001300719f",
+      "id": "05d8847a942948ee",
       "kind": "style-block",
       "offset": 500,
       "source": "css/css-overflow/line-clamp/block-ellipsis-041.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6093b53008bc1964",
+      "kind": "style-block",
+      "offset": 795,
+      "source": "css/css-overflow/line-clamp/line-clamp-057.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -290237,6 +293171,15 @@
       "kind": "style-block",
       "offset": 535,
       "source": "css/css-overflow/line-clamp/line-clamp-013.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c331d1db0e8473a5",
+      "kind": "style-block",
+      "offset": 437,
+      "source": "css/css-overflow/line-clamp/line-clamp-form-textarea-003.tentative.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -290629,9 +293572,9 @@
     },
     {
       "detail": "",
-      "id": "9d9f5bd5b34c03ab",
+      "id": "6f92e963c78d0630",
       "kind": "style-block",
-      "offset": 861,
+      "offset": 845,
       "source": "css/css-overflow/line-clamp/line-clamp-form-button-008.html",
       "status": "pass",
       "suite": "wpt-css"
@@ -292663,7 +295606,7 @@
     },
     {
       "detail": "",
-      "id": "86e70827e3845fde",
+      "id": "3d9b521637ebb99b",
       "kind": "style-block",
       "offset": 174,
       "source": "css/css-overflow/line-clamp/reference/line-clamp-form-textarea-003-ref.html",
@@ -292717,7 +295660,7 @@
     },
     {
       "detail": "",
-      "id": "764abecde8115cd5",
+      "id": "9e85b6bb0bd9b361",
       "kind": "style-block",
       "offset": 171,
       "source": "css/css-overflow/line-clamp/reference/line-clamp-form-input-003-ref.html",
@@ -292996,7 +295939,7 @@
     },
     {
       "detail": "",
-      "id": "6f0d0d5d88111624",
+      "id": "e9963ab409267751",
       "kind": "style-block",
       "offset": 224,
       "source": "css/css-overflow/line-clamp/reference/line-clamp-form-button-008-ref.html",
@@ -293437,7 +296380,7 @@
     },
     {
       "detail": "",
-      "id": "285f2a979cb8cc05",
+      "id": "1589680b1ff15d2a",
       "kind": "style-block",
       "offset": 153,
       "source": "css/css-overflow/line-clamp/reference/block-ellipsis-041-ref.html",
@@ -293648,6 +296591,15 @@
       "kind": "style-block",
       "offset": 75,
       "source": "css/css-overflow/line-clamp/reference/webkit-line-clamp-015-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e82e2c00ce4b81f6",
+      "kind": "style-block",
+      "offset": 159,
+      "source": "css/css-overflow/line-clamp/reference/line-clamp-057-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -294112,10 +297064,118 @@
     },
     {
       "detail": "",
-      "id": "30705fa8a7cafb93",
+      "id": "d0e0dea92bf12976",
+      "kind": "style-block",
+      "offset": 472,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-dynamic-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "a2612e7a675f3716",
       "kind": "style-block",
       "offset": 462,
       "source": "css/css-overflow/line-clamp/discard/discard-multicol-002.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3e59c40bac7c23df",
+      "kind": "style-block",
+      "offset": 667,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-012.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "811a5dabdbfb0faa",
+      "kind": "style-block",
+      "offset": 554,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-dynamic-002.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "622ae39d34dcca74",
+      "kind": "style-block",
+      "offset": 501,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-005.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "60aa4c4dafd1c6e3",
+      "kind": "style-block",
+      "offset": 397,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-007.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ce8ae709d5421b64",
+      "kind": "style-block",
+      "offset": 429,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-009.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "23ea8d31fa38a80d",
+      "kind": "style-block",
+      "offset": 561,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-015.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "7b5e36aa8c2c6531",
+      "kind": "style-block",
+      "offset": 508,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-006.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2d15650c05ee84f7",
+      "kind": "style-block",
+      "offset": 670,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-016.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "0272376cd042287d",
+      "kind": "style-block",
+      "offset": 553,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-010.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b5c1c0bd9726c1d9",
+      "kind": "style-block",
+      "offset": 576,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-013.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ae4ca0a3546fc23d",
+      "kind": "style-block",
+      "offset": 592,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-017.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -294139,10 +297199,37 @@
     },
     {
       "detail": "",
+      "id": "ebe814f232428103",
+      "kind": "style-block",
+      "offset": 530,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-014.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "1ed9a68bc7688b76",
       "kind": "style-block",
       "offset": 422,
       "source": "css/css-overflow/line-clamp/discard/discard-multicol-001.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "de30d3b22442d956",
+      "kind": "style-block",
+      "offset": 537,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-008.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3d06cf0f7abc189a",
+      "kind": "style-block",
+      "offset": 503,
+      "source": "css/css-overflow/line-clamp/discard/discard-multicol-011.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -294157,6 +297244,51 @@
     },
     {
       "detail": "",
+      "id": "401b51675e270b11",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-007-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "c3ed580720b5ce62",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-016-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "2ff40e7046eb6132",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-010-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "3c2d85ccc62f5abf",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-dynamic-002-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "fce2ea1106a4d4c0",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-015-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "9cbde030fa2ed438",
       "kind": "style-block",
       "offset": 167,
@@ -294166,10 +297298,100 @@
     },
     {
       "detail": "",
+      "id": "ab2178a8c0e1ca33",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-008-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "97ff5904b4516faf",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-dynamic-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "6b78602ca8dcfb8e",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-017-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "612c52e0c323023b",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-013-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "4ed6bb7be7bf8da2",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-006-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "69fa860340bca51f",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-011-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "88b938a85cee2d81",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-005-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "8915b6f67399d8c1",
       "kind": "style-block",
       "offset": 167,
       "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-001-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "5c9ebbe3b052c541",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-009-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "b73e17fae07e0857",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-014-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "ef5577afbb17e25b",
+      "kind": "style-block",
+      "offset": 90,
+      "source": "css/css-overflow/line-clamp/discard/reference/discard-multicol-012-ref.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -294544,6 +297766,15 @@
     },
     {
       "detail": "",
+      "id": "9371476b519dad0d",
+      "kind": "style-block",
+      "offset": 215,
+      "source": "css/css-position/sticky/position-sticky-fixed-ancestor-001-print-ref.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "ee5a01158f65e41c",
       "kind": "style-block",
       "offset": 465,
@@ -294656,6 +297887,15 @@
       "kind": "style-block",
       "offset": 417,
       "source": "css/css-position/sticky/position-sticky-scrollIntoView.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "bdca7201c4db3dc7",
+      "kind": "style-block",
+      "offset": 534,
+      "source": "css/css-position/sticky/position-sticky-fixed-ancestor-001-print.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -295039,6 +298279,15 @@
     },
     {
       "detail": "",
+      "id": "0632beb6bcda9a47",
+      "kind": "style-block",
+      "offset": 480,
+      "source": "css/css-position/sticky/position-sticky-fixed-ancestor-005.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
       "id": "f39dc05291b1b9f6",
       "kind": "style-block",
       "offset": 322,
@@ -295205,6 +298454,15 @@
       "kind": "style-block",
       "offset": 456,
       "source": "css/css-position/sticky/position-sticky-table-thead-top.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "e2981de38adbcc36",
+      "kind": "style-block",
+      "offset": 450,
+      "source": "css/css-position/sticky/position-sticky-fixed-ancestor-004.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -296186,6 +299444,15 @@
       "kind": "style-block",
       "offset": 124,
       "source": "css/css-position/crashtests/inline-containing-block-multicol-balancing-002.html",
+      "status": "pass",
+      "suite": "wpt-css"
+    },
+    {
+      "detail": "",
+      "id": "df813b46d232815d",
+      "kind": "style-block",
+      "offset": 106,
+      "source": "css/css-position/crashtests/abspos-move-removes-scrollbar.html",
       "status": "pass",
       "suite": "wpt-css"
     },
@@ -309042,8 +312309,8 @@
       "suite": "wpt-css"
     }
   ],
-  "duration_seconds": 127.207,
-  "generated_at": "2026-12-07T13:28:33Z",
+  "duration_seconds": 132.09,
+  "generated_at": "2026-12-14T19:17:41Z",
   "minifier": {
     "commit": "4866db785c78abb564697ade821d0e4425b89364",
     "name": "Minify++",
@@ -309060,16 +312327,16 @@
   "sources": {
     "wpt": {
       "branch": "master",
-      "revision": "003a8c110d4f21af310e6efb32abeac7a51c2deb",
-      "synced_at": "2026-12-07T13:26:19Z",
+      "revision": "9e5e0a20b0610814eb9609a2239db9f96c0de46d",
+      "synced_at": "2026-12-14T19:15:23Z",
       "url": "https://github.com/web-platform-tests/wpt.git"
     }
   },
   "summary": {
     "counts": {
       "cssom-difference": 5,
-      "pass": 34328
+      "pass": 34691
     },
-    "total": 34333
+    "total": 34696
   }
 }
